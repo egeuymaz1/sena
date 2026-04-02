@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sena Korkmaz — CV</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .cv-page {
+      min-height: 100vh;
+      padding: 40px 60px 100px;
+      background-color: #ffffff;
+      color: #111111;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cv-header {
+      margin-bottom: 40px;
+    }
+
+    .cv-name {
+      font-size: 28px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .cv-title {
+      font-size: 14px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .cv-section-title {
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      opacity: 0.7;
+    }
+
+    .cv-section {
+      margin-bottom: 28px;
+    }
+
+    .cv-text {
+      font-size: 14px;
+      line-height: 1.7;
+      opacity: 0.9;
+    }
+
+    .cv-list {
+      list-style: none;
+      padding-left: 0;
+      font-size: 14px;
+      line-height: 1.7;
+      opacity: 0.9;
+    }
+
+    .cv-list li + li {
+      margin-top: 6px;
+    }
+
+    .cv-video-wrap {
+      margin-bottom: 32px;
+    }
+
+    .cv-video {
+      width: 100%;
+      max-height: 420px;
+      object-fit: contain;
+      background: transparent;
+    }
+
+    @media (max-width: 900px) {
+      .cv-page {
+        padding: 24px 20px 100px;
+      }
+
+      .cv-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-page">
+    <header class="cv-header">
+      <div class="cv-name">Sena Korkmaz</div>
+      <div class="cv-title">AI Visual / Creative Direction</div>
+    </header>
+
+    <div class="cv-video-wrap">
+      <video class="cv-video" src="cv/freepik_a-static-minimal-blackandwhite-illustration-of-a-girls-face-centered-on-a-plain-light-background.-the-drawing-style-must-remain-exactly-the-same-with-no-transformation-no-redraw-no-added-_0002.mp4" autoplay muted loop playsinline></video>
+    </div>
+
+    <main class="cv-grid">
+      <section>
+        <div class="cv-section">
+          <h2 class="cv-section-title">Hakkımda</h2>
+          <p class="cv-text">
+            Yapay zeka ile görsel anlatılar üreten, sinematik ve deneysel kareler üzerine
+            çalışan bir görsel tasarımcı. Algoritmalar ile fotoğraf estetiğini birleştirerek
+            yeni hikâye alanları açmayı hedefliyorum.
+          </p>
+        </div>
+
+        <div class="cv-section">
+          <h2 class="cv-section-title">Deneyim</h2>
+          <ul class="cv-list">
+            <li><strong>AI Visual Artist</strong> — Freelance / 20XX–…</li>
+            <li>Moda, müzik ve kültür projeleri için yapay zeka tabanlı görsel üretimler.</li>
+            <li>Sürreal sahneler, karakter tasarımları ve atmosferik hikâye kareleri.</li>
+          </ul>
+        </div>
+
+        <div class="cv-section">
+          <h2 class="cv-section-title">Eğitim</h2>
+          <ul class="cv-list">
+            <li>Görsel İletişim / Fotoğraf — (okul / yıl bilgisini buraya ekleyin)</li>
+          </ul>
+        </div>
+      </section>
+
+      <aside>
+        <div class="cv-section">
+          <h2 class="cv-section-title">Bilgi &amp; Araçlar</h2>
+          <ul class="cv-list">
+            <li>Yapay zeka görsel üretim araçları (Midjourney, Stable Diffusion vb.)</li>
+            <li>Fotoğraf ve ışık dili, hikâye kurgusu</li>
+            <li>Adobe Photoshop / Lightroom</li>
+          </ul>
+        </div>
+
+        <div class="cv-section">
+          <h2 class="cv-section-title">İletişim</h2>
+          <ul class="cv-list">
+            <li>E-posta: example@mail.com</li>
+            <li>Konum: (şehir / ülke)</li>
+            <li>Portfolyo: (linkinizi buraya ekleyin)</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <footer class="bottom-bar">
+    <div class="bar-section bar-left"><a href="index.html" class="bar-link">Sena Korkmaz</a></div>
+    <div class="bar-section bar-center">
+      <a href="cv.html" class="bar-link">CV</a>
+    </div>
+    <div class="bar-section bar-right">
+      <a href="mailto:example@mail.com" class="bar-link">İletişim</a>
+    </div>
+  </footer>
+</body>
+</html>
